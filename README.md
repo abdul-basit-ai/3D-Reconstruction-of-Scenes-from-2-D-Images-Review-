@@ -1,12 +1,20 @@
+<div align="center">
+
 # 3D Reconstruction from 2D Images
 
 **A semester literature review by Abdul Basit, supervised by Dr. Hedi Tabia.**
+
+</div>
 
 > **Problem.** How can a system recover the appearance or geometry of a 3D scene from photographs, especially when objects hide parts of the scene or only a few viewpoints are available?
 >
 > **Answer.** The review compares six methods by what they represent, how they use the input views, and where they spend compute. A method suited to rendering new views may serve a different purpose from one designed to recover a detailed surface.
 
+<div align="center">
+
 [Read the six-page review](Abdul_Basit_Semester_Project.pdf) · [See the poster](project_poster.pdf) · [Browse the comparison workbook](3D%20Reconstruction.xlsx)
+
+</div>
 
 ## What changes across the methods?
 
